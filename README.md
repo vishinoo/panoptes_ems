@@ -22,8 +22,6 @@ Panoptes receives the incident, identifies what needs to be established, investi
 
 ### Screenshots
 
-<!-- Replace these placeholders with screenshots from your demo -->
-
 #### Incident Intelligence Console
 
 <img width="1189" height="644" alt="Screenshot 2026-09-13 at 5 07 04 PM" src="https://github.com/user-attachments/assets/cc483525-a08c-46ce-84e4-a6bb153be077" />
